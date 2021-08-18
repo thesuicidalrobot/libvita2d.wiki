@@ -1,0 +1,1 @@
+This section covers loading image files.
