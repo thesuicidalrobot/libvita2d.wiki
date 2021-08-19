@@ -55,12 +55,14 @@ _Parameters_
 Draws the full unaltered image with image scaling options.
   
 _Code_  
-'void vita2d_draw_texture_scale(const vita2d_texture *texture, float x, float y, float x_scale, float y_scale);'  
+`void vita2d_draw_texture_scale(const vita2d_texture *texture, float x, float y, float x_scale, float y_scale);`  
   
 _Parameters_  
-|vita2d_texture *|texture|The pointer to your loaded texture|  
+|Type|Name|Description|
+|----------------|-------|----------------------------------| 
+|vita2d_texture *|texture|The pointer to your loaded texture| 
 |float|x|The X position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
-|float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.| 
+|float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
 |float|x_scale|The X scale amount. Negative numbers can be used to flip the image on its X axis.|  
 |float|y_scale|The Y scale amount. Negative numbers can be used to flip the image on its Y axis.| 
   
