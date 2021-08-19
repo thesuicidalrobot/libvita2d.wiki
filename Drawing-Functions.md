@@ -8,7 +8,7 @@ This section covers drawing sprites to the screen using textures. These textures
 Draws an unaltered version of the loaded image to the screen.
   
 _Code_  
-`void vita2d_draw_texture(const vita2d_texture *texture, float x, float y);`   
+`void vita2d_draw_texture(vita2d_texture *texture, float x, float y);`   
   
 _Parameters_  
 |Type|Name|Description|
@@ -18,8 +18,20 @@ _Parameters_
 |float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
 
 
-### vita2d_draw_texture_rotate
+### vita2d_draw_texture_rotate (vita2d_texture *, float, float, float)
 ***
+Draws the full unaltered texture with rotation from the upper left corner.  
+  
+_Code_  
+`void vita2d_draw_texture_rotate(const vita2d_texture *texture, float x, float y, float rad);`  
+  
+_Parameters_  
+|Type|Name|Description|
+|----|----|-----------|
+|vita2d_texture *|texture|The pointer to your loaded texture|  
+|float|x|The X position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
+|float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.| 
+|float|rad|The radians set for the rotation. The image will be rotated from the upper left corner.|
 
 ### vita2d_draw_texture_rotate_hotspot
 ***
