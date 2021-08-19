@@ -3,7 +3,7 @@
 ***
 This section covers drawing sprites to the screen using textures. These textures will need to be loaded into memory before these functions can be used.
 
-### vita2d_draw_texture
+### vita2d_draw_texture(vita2d_texture *, float, float)
 ***
 Draws an unaltered version of the loaded image to the screen.
   
@@ -14,8 +14,8 @@ _Parameters_
 |Type|Name|Description|
 |----|----|-----------|
 |vita2d_texture *|texture|The pointer to your loaded texture|  
-|float|x|The X position where the upper left corner of the image will be placed on the screen|  
-|float|y|The Y position where the upper left corner of the image will be placed on the screen|  
+|float|x|The X position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
+|float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
 
 
 ### vita2d_draw_texture_rotate
