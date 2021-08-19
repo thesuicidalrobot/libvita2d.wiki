@@ -68,7 +68,7 @@ _Parameters_
   
 ### vita2d_draw_texture_part(vita2d_texture *, float, float, float, float, float, float)
 ***
-Draws a user defined portion of the originally loaded image to the screen  
+Draws a user defined portion of the loaded image to the screen.  
 
 _Code_  
 `void vita2d_draw_texture_part(const vita2d_texture *texture, float x, float y, float tex_x, float tex_y, float tex_w, float tex_h);`  
