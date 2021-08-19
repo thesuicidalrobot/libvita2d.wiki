@@ -20,7 +20,7 @@ _Parameters_
 
 ### vita2d_draw_texture_rotate (vita2d_texture *, float, float, float)
 ***
-Draws the full unaltered texture with rotation from the upper left corner.  
+Draws the full unaltered texture with the rotation anchor point set in the upper left corner.  
   
 _Code_  
 `void vita2d_draw_texture_rotate(const vita2d_texture *texture, float x, float y, float rad);`  
@@ -33,9 +33,23 @@ _Parameters_
 |float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.| 
 |float|rad|The radians set for the rotation. The image will be rotated from the upper left corner.|
 
-### vita2d_draw_texture_rotate_hotspot
+### vita2d_draw_texture_rotate_hotspot(vita2d_texture *, float, float, float, float, float)
 ***
-
+Draws the full unaltered texture with the rotation anchor point set in a user defined position.  
+  
+_Code_  
+`vita2d_draw_texture_rotate_hotspot(const vita2d_texture *texture, float x, float y, float rad, float center_x, float center_y);`  
+  
+_Parameters_  
+|Type|Name|Description|
+|----|----|-----------|
+|vita2d_texture *|texture|The pointer to your loaded texture|  
+|float|x|The X position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
+|float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.| 
+|float|rad|The radians set for the rotation. The image will be rotated from the upper left corner.|
+|float|center_x|The X position relative to the image that will be used as the anchor point for the rotation.| 
+|float|center_y|The Y position relative to the image that will be used as the anchor point for the rotation.|  
+  
 ### vita2d_draw_texture_scale
 ***
 
