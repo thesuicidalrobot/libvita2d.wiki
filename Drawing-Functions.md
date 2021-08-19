@@ -5,23 +5,39 @@ This section covers drawing sprites to the screen using textures. These textures
 
 ### vita2d_draw_texture
 ***
+Draws the entire image as is to the screen.  
+  
+_Code_  
+`void vita2d_draw_texture(const vita2d_texture *texture, float x, float y);`   
+  
+_Parameters_  
+|Type|Name|Description|
+|----|----|-----------|
+|vita2d_texture *|texture|The pointer to your loaded texture|  
+|float|x|The X position where the upper left corner of the image will be placed on the screen|  
+|float|y|The Y position where the upper left corner of the image will be placed on the screen|  
+
 
 ### vita2d_draw_texture_rotate
 ***
 
-### void vita2d_draw_texture_rotate_hotspot
+### vita2d_draw_texture_rotate_hotspot
 ***
 
-### void vita2d_draw_texture_scale
+### vita2d_draw_texture_scale
 ***
 
-### void vita2d_draw_texture_part
+### vita2d_draw_texture_part
 ***
 
-void vita2d_draw_texture_part_scale
+### vita2d_draw_texture_part_scale
+***
 
-void vita2d_draw_texture_scale_rotate_hotspot
+### vita2d_draw_texture_scale_rotate_hotspot
+***
 
-void vita2d_draw_texture_scale_rotate
+### vita2d_draw_texture_scale_rotate
+***
 
-void vita2d_draw_texture_part_scale_rotate
+### vita2d_draw_texture_part_scale_rotate
+***
