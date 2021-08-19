@@ -1,6 +1,7 @@
+This section covers the various drawing functions that are available in Libvita2d.
+
 # Drawing Sprites
 
-***
 This section covers drawing sprites to the screen using textures. These textures will need to be loaded into memory before these functions can be used.
 
 ### vita2d_draw_texture(vita2d_texture *, float, float)
