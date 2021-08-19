@@ -5,7 +5,7 @@ This section covers drawing sprites to the screen using textures. These textures
 
 ### vita2d_draw_texture
 ***
-Draws the entire image as is to the screen.  
+Draws an unaltered version of the loaded image to the screen.
   
 _Code_  
 `void vita2d_draw_texture(const vita2d_texture *texture, float x, float y);`   
