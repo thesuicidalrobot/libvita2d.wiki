@@ -107,8 +107,24 @@ _Parameters_
 |float|y_scale|The Y scale amount. Negative numbers can be used to flip the image on its Y axis.|  
 
 
-### vita2d_draw_texture_scale_rotate_hotspot
+### vita2d_draw_texture_scale_rotate_hotspot(vita2d_texture *, float, float, float, float, float, float, float)
 ***
+Draws the full unaltered texture with the rotation anchor point set in a user defined position and features the ability to scale the image. 
+
+_Code_  
+`void vita2d_draw_texture_scale_rotate_hotspot(const vita2d_texture *texture, float x, float y, float x_scale, float y_scale, float rad, float center_x, float center_y);`  
+  
+_Parameters_  
+|Type|Name|Description|
+|----------------|-------|----------------------------------| 
+|vita2d_texture *|texture|The pointer to your loaded texture| 
+|float|x|The X position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
+|float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
+|float|x_scale|The X scale amount. Negative numbers can be used to flip the image on its X axis.|  
+|float|y_scale|The Y scale amount. Negative numbers can be used to flip the image on its Y axis.|  
+|float|rad|The radians set for the rotation. The image will be rotated from the upper left corner.|
+|float|center_x|The X position relative to the image that will be used as the anchor point for the rotation.| 
+|float|center_y|The Y position relative to the image that will be used as the anchor point for the rotation.|  
 
 ### vita2d_draw_texture_scale_rotate
 ***
