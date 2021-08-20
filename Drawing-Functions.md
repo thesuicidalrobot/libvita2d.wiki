@@ -85,8 +85,27 @@ _Parameters_
 |float|tex_w|The width of the portion of the image that will be drawn on screen.|  
 |float|tex_h|The height of the portion of the image that will be drawn on screen.|
 
-### vita2d_draw_texture_part_scale
+### vita2d_draw_texture_part_scale (vita2d_texture, float, float, float, float, float, float, float, float)
 ***
+Draws a user defined portion of the loaded image to the screen and features the ability to scale the image.  
+
+_Code_  
+`void vita2d_draw_texture_part_scale(const vita2d_texture *texture, float x, float y, float tex_x, float tex_y, float tex_w, float tex_h, float x_scale, float y_scale);
+`  
+  
+_Parameters_  
+|Type|Name|Description|
+|----------------|-------|----------------------------------| 
+|vita2d_texture *|texture|The pointer to your loaded texture| 
+|float|x|The X position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
+|float|y|The Y position of the texture relative to the screen. The upper left corner of the image will be placed at this position.|  
+|float|tex_x|The X position of the portion of the image that will be drawn on screen.|  
+|float|tex_y|The Y position of the portion of the image that will be drawn on screen.|  
+|float|tex_w|The width of the portion of the image that will be drawn on screen.|  
+|float|tex_h|The height of the portion of the image that will be drawn on screen.|  
+|float|x_scale|The X scale amount. Negative numbers can be used to flip the image on its X axis.|  
+|float|y_scale|The Y scale amount. Negative numbers can be used to flip the image on its Y axis.|  
+
 
 ### vita2d_draw_texture_scale_rotate_hotspot
 ***
