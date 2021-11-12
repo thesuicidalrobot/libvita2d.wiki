@@ -220,4 +220,15 @@ _Code_
 
 ### vita2d_draw_fill_circle(float x, float y, float radius, unsigned int color);
 ***
-Draws a circle placing the upper left cor
+Draws a circle placing the origin point at the center of the circle.
+
+_code_
+
+`vita2d_draw_fill_circle(float x, float y, float radius, unsigned int color);`
+
+|Type|Name|Description|
+|----------------|-------|----------------------------------|
+|float|x|The x position of the center of the circle.|
+|float|y|The y position of the center of the circle.|
+|float|radius|The radius of the circle.|
+|unsigned int|color|The color of the circle. `RGBA8(r,g,b,a)`|
