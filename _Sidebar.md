@@ -1,1 +1,5 @@
-This is a test
+[Home](https://github.com/thesuicidalrobot/libvita2d/wiki)
+[Getting Started](https://github.com/thesuicidalrobot/libvita2d/wiki/Getting-Started)
+[Loading Image Files](https://github.com/thesuicidalrobot/libvita2d/wiki/Loading-Image-Files)
+[Drawing Functions](https://github.com/thesuicidalrobot/libvita2d/wiki/Drawing-Functions)
+[Shaders](https://github.com/thesuicidalrobot/libvita2d/wiki/Shaders)
