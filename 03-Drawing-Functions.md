@@ -168,7 +168,7 @@ _Parameters_
 
 
 # Other Drawing Functions
-This section covers the additional drawing functions (Ex. Shapes, Lines, and Pixels).
+This section covers the additional drawing functions which do not utilize textures. (Ex. Shapes, Lines, and Pixels).
 
 ### vita2d_draw_pixel(float x, float y, unsigned int color);
 ***
